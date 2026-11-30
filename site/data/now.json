@@ -1,17 +1,17 @@
 {
-  "updated": "2026-11-29T23:50:40Z",
+  "updated": "2026-11-30T07:18:27Z",
   "items": {
     "Bergen": {
       "value": "7°C",
-      "icon": "🌧️"
+      "icon": "☁️"
     },
     "Paris": {
-      "value": "5°C",
-      "icon": "🌦️"
+      "value": "3°C",
+      "icon": "🌫️"
     }
   },
   "summary": {
-    "en": "The weather is cold in both. Bergen is warmer than Paris today",
-    "fr": "Il fait froid dans les deux villes. Bergen est plus chaud que Paris aujourd'hui"
+    "en": "The weather feels colder in Paris. Bergen is warmer than Paris today",
+    "fr": "Il fait plus froid à Paris. Bergen est plus chaud que Paris aujourd'hui"
   }
 }
