@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-06T21:40:37Z",
+  "updated": "2026-12-07T03:08:43Z",
   "items": {
     "Bergen": {
       "value": "6°C",
-      "icon": "🌦️"
+      "icon": "☁️"
     },
     "Paris": {
-      "value": "2°C",
-      "icon": "☁️"
+      "value": "1°C",
+      "icon": "🌫️"
     }
   },
   "summary": {
