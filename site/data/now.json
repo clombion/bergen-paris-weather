@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-25T02:55:52Z",
+  "updated": "2026-12-25T10:06:09Z",
   "items": {
     "Bergen": {
-      "value": "7°C",
-      "icon": "🌦️"
+      "value": "8°C",
+      "icon": "☁️"
     },
     "Paris": {
       "value": "11°C",
@@ -11,7 +11,7 @@
     }
   },
   "summary": {
-    "en": "The weather feels colder in Bergen. 4°C gap today — smaller than the decade average of 5°C",
-    "fr": "Il fait plus froid à Bergen. Écart de 4°C aujourd'hui — plus faible que la moyenne décennale de 5°C"
+    "en": "The weather feels colder in Bergen. 3°C gap today — smaller than the decade average of 5°C",
+    "fr": "Il fait plus froid à Bergen. Écart de 3°C aujourd'hui — plus faible que la moyenne décennale de 5°C"
   }
 }
